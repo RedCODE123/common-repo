@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.common.scaffold</groupId>
+    <artifactId>common-springboot-scaffold</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>common-springboot-scaffold</name>
+
+    <modules>
+        <module>common-scaffold-parent</module>
+        <module>common-scaffold-bom</module>
+        <module>common-scaffold-common</module>
+        <module>common-scaffold-core</module>
+        <module>common-scaffold-starter-web</module>
+        <module>common-scaffold-starter-log</module>
+        <module>common-scaffold-starter-auth</module>
+        <module>common-scaffold-starter-dataperm</module>
+        <module>common-scaffold-starter-mybatis</module>
+        <module>common-scaffold-starter-redis</module>
+        <module>common-scaffold-starter-mq</module>
+        <module>common-scaffold-starter-io</module>
+        <module>common-scaffold-starter-threadpool</module>
+        <module>common-scaffold-starter-monitor</module>
+        <module>common-scaffold-starter-gateway</module>
+        <module>common-scaffold-samples</module>
+    </modules>
+</project>
